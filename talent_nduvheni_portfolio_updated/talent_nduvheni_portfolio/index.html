@@ -73,6 +73,13 @@ body:has(button:hover) #cursor-dot{ width:14px;height:14px; }
 body:has(a:hover) #cursor-ring,
 body:has(button:hover) #cursor-ring{ width:56px;height:56px;opacity:.5; }
 @media(hover:none){#cursor-dot,#cursor-ring{display:none}}
+.bird-flight{position:fixed;left:0;width:120px;height:60px;color:#D47A4F;opacity:0;pointer-events:none;z-index:5;will-change:transform,opacity;animation:birdsAcross 32s linear infinite}
+.bird-flight path{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.bird-flight:nth-of-type(1){top:17%;animation-delay:0s}
+.bird-flight:nth-of-type(2){top:39%;animation-delay:10s;--bird-scale:.78}
+.bird-flight:nth-of-type(3){top:62%;animation-delay:20s;--bird-scale:1.08}
+@keyframes birdsAcross{0%{transform:translate3d(-140px,18px,0) scale(var(--bird-scale,1));opacity:0}8%{opacity:.72}84%{opacity:.72}100%{transform:translate3d(calc(100vw + 140px),-24px,0) scale(var(--bird-scale,1));opacity:0}}
+@media(prefers-reduced-motion:reduce){.bird-flight{display:none}}
 
 /* ─────────────────────────────────────────────
    LAYOUT
@@ -561,6 +568,9 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px}
 <!-- custom cursor -->
 <div id="cursor-dot" aria-hidden="true"></div>
 <div id="cursor-ring" aria-hidden="true"></div>
+<svg class="bird-flight" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 29 Q16 18 24 29 Q32 18 40 29 M48 19 Q55 10 62 19 Q69 10 76 19 M82 34 Q88 27 94 34 Q100 27 106 34"/></svg>
+<svg class="bird-flight" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 29 Q16 18 24 29 Q32 18 40 29 M48 19 Q55 10 62 19 Q69 10 76 19 M82 34 Q88 27 94 34 Q100 27 106 34"/></svg>
+<svg class="bird-flight" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 29 Q16 18 24 29 Q32 18 40 29 M48 19 Q55 10 62 19 Q69 10 76 19 M82 34 Q88 27 94 34 Q100 27 106 34"/></svg>
 
 <a class="skip" href="#main">Skip to main content</a>
 
