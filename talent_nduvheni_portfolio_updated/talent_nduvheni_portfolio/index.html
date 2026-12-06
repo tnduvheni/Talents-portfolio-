@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#18352B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2318352B'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23C66A3D'%3ETN%3C/text%3E%3C/svg%3E">
-<title>Talent Nduvheni — The software Developer</title>
+<title>Talent Nduvheni — Software Developer</title>
 <meta name="description" content="Talent Nduvheni — Software Developer and IT Technician based in South Africa. Java, Spring Boot, Python, React.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,13 +73,13 @@ body:has(button:hover) #cursor-dot{ width:14px;height:14px; }
 body:has(a:hover) #cursor-ring,
 body:has(button:hover) #cursor-ring{ width:56px;height:56px;opacity:.5; }
 @media(hover:none){#cursor-dot,#cursor-ring{display:none}}
-.bird-flight{position:fixed;left:0;width:120px;height:60px;color:#D47A4F;opacity:0;pointer-events:none;z-index:5;will-change:transform,opacity;animation:birdsAcross 32s linear infinite}
-.bird-flight path{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.bird-flight:nth-of-type(1){top:17%;animation-delay:0s}
-.bird-flight:nth-of-type(2){top:39%;animation-delay:10s;--bird-scale:.78}
-.bird-flight:nth-of-type(3){top:62%;animation-delay:20s;--bird-scale:1.08}
-@keyframes birdsAcross{0%{transform:translate3d(-140px,18px,0) scale(var(--bird-scale,1));opacity:0}8%{opacity:.72}84%{opacity:.72}100%{transform:translate3d(calc(100vw + 140px),-24px,0) scale(var(--bird-scale,1));opacity:0}}
-@media(prefers-reduced-motion:reduce){.bird-flight{display:none}}
+.binary-field{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+.binary-flight{position:absolute;left:0;top:var(--binary-top,50%);color:#D47A4F;opacity:0;pointer-events:none;white-space:nowrap;font:500 12px/1 var(--mono);letter-spacing:.3em;text-shadow:0 0 12px color-mix(in srgb,currentColor 35%,transparent);will-change:transform,opacity;animation:binaryAcross 32s linear infinite}
+.binary-flight--1{--binary-top:17%;font-size:12px;animation-delay:0s}
+.binary-flight--2{--binary-top:39%;font-size:10px;animation-delay:10s;--binary-scale:.9}
+.binary-flight--3{--binary-top:62%;font-size:14px;animation-delay:20s;--binary-scale:1.08}
+@keyframes binaryAcross{0%{transform:translate3d(-140px,18px,0) scale(var(--binary-scale,1));opacity:0}8%{opacity:.5}84%{opacity:.5}100%{transform:translate3d(calc(100vw + 140px),-24px,0) scale(var(--binary-scale,1));opacity:0}}
+@media(prefers-reduced-motion:reduce){.binary-field{display:none}}
 
 /* ─────────────────────────────────────────────
    LAYOUT
@@ -568,9 +568,11 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px}
 <!-- custom cursor -->
 <div id="cursor-dot" aria-hidden="true"></div>
 <div id="cursor-ring" aria-hidden="true"></div>
-<svg class="bird-flight" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 29 Q16 18 24 29 Q32 18 40 29 M48 19 Q55 10 62 19 Q69 10 76 19 M82 34 Q88 27 94 34 Q100 27 106 34"/></svg>
-<svg class="bird-flight" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 29 Q16 18 24 29 Q32 18 40 29 M48 19 Q55 10 62 19 Q69 10 76 19 M82 34 Q88 27 94 34 Q100 27 106 34"/></svg>
-<svg class="bird-flight" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 29 Q16 18 24 29 Q32 18 40 29 M48 19 Q55 10 62 19 Q69 10 76 19 M82 34 Q88 27 94 34 Q100 27 106 34"/></svg>
+<div class="binary-field" aria-hidden="true">
+  <span class="binary-flight binary-flight--1">01010100 01000001 01001100 01000101 01001110 01010100</span>
+  <span class="binary-flight binary-flight--2">01001110 01000100 01010101 01010110 01001000 01000101 01001110 01001001</span>
+  <span class="binary-flight binary-flight--3">01000100 01000101 01010110 01000101 01001100 01001111 01010000 01000101 01010010</span>
+</div>
 
 <a class="skip" href="#main">Skip to main content</a>
 
@@ -644,10 +646,10 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px}
 <div class="stat-strip">
   <div class="wrap">
     <div class="stats">
-      <div class="stat"><span class="stat-num" data-count="9"><span>+</span></span><span class="stat-label">Projects shipped</span></div>
+      <div class="stat"><span class="stat-num" data-count="14"><span>+</span></span><span class="stat-label">Projects shipped</span></div>
       <div class="stat"><span class="stat-num" data-count="4"></span><span class="stat-label">Languages</span></div>
       <div class="stat"><span class="stat-num" data-count="2"><span>+</span></span><span class="stat-label">Years in tech</span></div>
-      <div class="stat"><span class="stat-num" data-count="1"></span><span class="stat-label">Live product</span></div>
+      <div class="stat"><span class="stat-num" data-count="7"></span><span class="stat-label">Live websites</span></div>
       <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Stack Overflow tabs</span></div>
     </div>
   </div>
@@ -820,6 +822,66 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px}
         <div class="work-stack">
           <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">MySQL</span>
         </div>
+      </article>
+
+      <!-- Aurea Studio -->
+      <article class="work-card js-tilt">
+        <div class="work-card-img"><img src="assets/previews/aurea.webp" alt="Aurea Studio website preview" loading="lazy"></div>
+        <p class="work-num">05</p>
+        <h3 class="work-title">Aurea Studio</h3>
+        <p class="work-desc">Ultra-luxury residential architecture website with scroll-led residence studies, services and a multi-step enquiry flow that drafts an email brief. Built in vanilla HTML, CSS and JavaScript.</p>
+        <div class="work-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+        <a class="work-link" href="https://aureastudio-delta.vercel.app/" target="_blank" rel="noopener">View site →</a>
+      </article>
+
+      <!-- ARQ Arquitectura -->
+      <article class="work-card js-tilt">
+        <div class="work-card-img"><img src="assets/previews/arq.webp" alt="ARQ Arquitectura website preview" loading="lazy"></div>
+        <p class="work-num">06</p>
+        <h3 class="work-title">ARQ Arquitectura</h3>
+        <p class="work-desc">Architecture studio site with an animated hero, filterable project gallery, lightbox and chat assistant. GSAP and ScrollTrigger handle the scroll-driven storytelling.</p>
+        <div class="work-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">GSAP</span></div>
+        <a class="work-link" href="https://arquitectura-drab.vercel.app/" target="_blank" rel="noopener">View site →</a>
+      </article>
+
+      <!-- Mashau Consulting -->
+      <article class="work-card js-tilt">
+        <div class="work-card-img"><img src="assets/previews/mashau.webp" alt="Mashau Consulting website preview" loading="lazy"></div>
+        <p class="work-num">07</p>
+        <h3 class="work-title">Mashau Consulting</h3>
+        <p class="work-desc">Business registration and compliance consultancy site covering NHBRC, CIDB, SARS and labour services, plus an IT services section and consultation form.</p>
+        <div class="work-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span></div>
+        <a class="work-link" href="https://mashauconsulting.vercel.app/" target="_blank" rel="noopener">View site →</a>
+      </article>
+
+      <!-- ARQ Arquitectura — Studio site -->
+      <article class="work-card js-tilt">
+        <div class="work-card-img"><img src="assets/previews/arq-studio.webp" alt="ARQ Arquitectura studio website preview" loading="lazy"></div>
+        <p class="work-num">08</p>
+        <h3 class="work-title">ARQ Arquitectura — Studio</h3>
+        <p class="work-desc">A second, editorial build for the Johannesburg architecture studio. Full-screen hero render, filterable portfolio, studio story, archive page and a five-step project enquiry flow.</p>
+        <div class="work-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+        <a class="work-link" href="https://architecturarza-kappa.vercel.app/" target="_blank" rel="noopener">View site →</a>
+      </article>
+
+      <!-- Holloway & Hound -->
+      <article class="work-card js-tilt">
+        <div class="work-card-img"><img src="assets/previews/holloway.webp" alt="Holloway and Hound website preview" loading="lazy"></div>
+        <p class="work-num">09</p>
+        <h3 class="work-title">Holloway &amp; Hound</h3>
+        <p class="work-desc">Scroll-driven architecture and interior design site. Scene-by-scene storytelling, a project gallery with lightbox and a minimal editorial layout.</p>
+        <div class="work-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+        <a class="work-link" href="https://hollowayandhound.vercel.app/" target="_blank" rel="noopener">View site →</a>
+      </article>
+
+      <!-- Another Lifestyles Studio -->
+      <article class="work-card js-tilt">
+        <div class="work-card-img"><img src="assets/previews/hairsalon.webp" alt="Another Lifestyles Studio website preview" loading="lazy"></div>
+        <p class="work-num">10</p>
+        <h3 class="work-title">Another Lifestyles Studio</h3>
+        <p class="work-desc">Hair salon website for a Cape Town studio. Service menu with pricing, gallery, reviews carousel and an appointment request flow that prepares a booking brief.</p>
+        <div class="work-stack"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+        <a class="work-link" href="https://hairsalon-theta.vercel.app/" target="_blank" rel="noopener">View site →</a>
       </article>
 
     </div>
@@ -1112,7 +1174,12 @@ var PROJECTS=[
   {id:'airlog',name:'AirLog',kind:'Flight-hour tracker',stack:['Application development','Data management'],langs:[],sum:'Flight-hour tracking app for recording and managing aviation flight-time data. Focused on clean data entry and reliable record keeping.',accent:'#4a9ede',bg:'#0d1b2a'},
   {id:'hotel',name:'Hotel Booking',kind:'Booking software',stack:['Java','Spring Boot','MySQL'],langs:['Java'],sum:'Team project replacing a hotel\'s paper records. Receptionists book guests, owners track occupancy. Spring Boot + MySQL with rooms, clients and bookings.',accent:'#c0a0f0',bg:'#12101e'},
   {id:'robot',name:'Robot World',kind:'Client-server simulation',stack:['Java','Maven','Command pattern'],langs:['Java'],sum:'Team project at WeThinkCode_: a robot simulation with multi-client server and GUI. Robot subclasses, collision handling, full UML, command pattern.',accent:'#f09060',bg:'#1a0f0d'},
-  {id:'arq',name:'ARQ Arquitectura',kind:'Architecture firm website',stack:['HTML','CSS','JavaScript','GSAP'],langs:['JavaScript'],sum:'Static website for an architecture firm. Dark design system, GSAP animations, smooth scrolling, masonry portfolio grid.',accent:'#e0c880',bg:'#0f0f0f'},
+  {id:'arq',name:'ARQ Arquitectura',kind:'Architecture studio website',stack:['HTML','CSS','JavaScript','GSAP'],langs:['JavaScript'],url:'https://arquitectura-drab.vercel.app/',cta:'View site',img:'assets/previews/arq.webp',sum:'Live website for a Johannesburg architecture studio. Scroll-led hero, filterable project gallery, lightbox, 3D studio room and a chat assistant — animated with GSAP and ScrollTrigger.',accent:'#C0392B',bg:'#2b2e26'},
+  {id:'aurea',name:'Aurea Studio',kind:'Luxury architecture website',stack:['HTML','CSS','JavaScript'],langs:['JavaScript'],url:'https://aureastudio-delta.vercel.app/',cta:'View site',img:'assets/previews/aurea.webp',sum:'Ultra-luxury residential architecture website with scroll-driven residence studies, services, studio story and a multi-step enquiry flow that prepares an email brief.',accent:'#D8C7A0',bg:'#0e0e0e'},
+  {id:'mashau',name:'Mashau Consulting',kind:'Business compliance website',stack:['HTML','CSS','JavaScript','Bootstrap'],langs:['JavaScript'],url:'https://mashauconsulting.vercel.app/',cta:'View site',img:'assets/previews/mashau.webp',sum:'Website for a South African business registration and compliance consultancy: service catalogue, IT services, process steps and a consultation request form.',accent:'#53645C',bg:'#f8faf7'},
+  {id:'arq-studio',name:'ARQ Arquitectura — Studio',kind:'Architecture studio website',stack:['HTML','CSS','JavaScript'],langs:['JavaScript'],url:'https://architecturarza-kappa.vercel.app/',cta:'View site',img:'assets/previews/arq-studio.webp',sum:'A second, editorial build for the Johannesburg architecture studio. Full-screen hero render, filterable portfolio, studio story, archive page and a five-step project enquiry flow that prepares an email brief.',accent:'#A67C52',bg:'#f5f1e8'},
+  {id:'holloway',name:'Holloway & Hound',kind:'Architecture & interior design website',stack:['HTML','CSS','JavaScript'],langs:['JavaScript'],url:'https://hollowayandhound.vercel.app/',cta:'View site',img:'assets/previews/holloway.webp',sum:'Scroll-driven architecture and interior design site. Scene-by-scene storytelling, a project gallery with lightbox, image drift effects and a minimal editorial layout.',accent:'#C2A878',bg:'#141210'},
+  {id:'hairsalon',name:'Another Lifestyles Studio',kind:'Hair salon website',stack:['HTML','CSS','JavaScript'],langs:['JavaScript'],url:'https://hairsalon-theta.vercel.app/',cta:'View site',img:'assets/previews/hairsalon.webp',sum:'Hair salon website for a Cape Town studio: service menu with pricing, gallery, reviews carousel and an appointment request flow that prepares a booking brief.',accent:'#C08870',bg:'#f7efe8'},
   {id:'data',name:'Data pipelines',kind:'ETL & data processing',stack:['Python','Apache Beam','pandas','ETL'],langs:['Python'],sum:'ETL work transforming structured data with Python, Apache Beam and pandas. Part of data engineering coursework.',accent:'#5FD39A',bg:'#0f1a0f'},
   {id:'oop',name:'OOP assessments',kind:'Coursework — WeThinkCode_',stack:['Java','JUnit 5','Generics'],langs:['Java'],sum:'Java projects of increasing complexity — tournament manager to food delivery platform, using generics and tested with JUnit 5.',accent:'#f0d060',bg:'#1a1505'}
 ];
@@ -1159,7 +1226,10 @@ function renderList(){
   var shown=visible();if(!shown.length){plist.appendChild(mk('p','proj-empty','No projects match that search.'));requestAnimationFrame(updateProjectControls);return;}
   shown.forEach(function(p){
     var card=mk('article','project-card');
-    var preview=mk('div','project-card-img');preview.appendChild(detailSvg(p));card.appendChild(preview);
+    var preview=mk('div','project-card-img');
+    if(p.img){var shot=mk('img',null);shot.src=p.img;shot.alt=p.name+' website preview';shot.loading='lazy';preview.appendChild(shot);}
+    else preview.appendChild(detailSvg(p));
+    card.appendChild(preview);
     card.appendChild(mk('h3',null,p.name));card.appendChild(mk('p','proj-kind',p.kind));card.appendChild(mk('p',null,p.sum));
     var stack=mk('div','work-stack');p.stack.forEach(function(s){stack.appendChild(mk('span','chip',s));});card.appendChild(stack);
     if(p.url){var a=mk('a','work-link',p.cta+' →');a.href=p.url;a.target='_blank';a.rel='noopener noreferrer';card.appendChild(a);}
@@ -1241,7 +1311,7 @@ function answerAboutTalent(question){
   if(/skill|language|stack|technology|tech|code|program/.test(q))return 'Java, Python, JavaScript and TypeScript are the main languages. He also works with Spring Boot, REST APIs, WebSockets, React, React Native, MySQL, Apache Beam and pandas. A respectable toolbox; no actual toolbox required.';
   if(/experience|work|job|career|suvwey|health/.test(q))return 'Talent is a Software Developer at Suvwey Enterprise, building features for live web apps. Before that, he was an IT Technician with South Africa’s Department of Health, keeping systems and people moving.';
   if(/education|study|college|wethink|qualification|diploma/.test(q))return 'He is studying software development at WeThinkCode_ and holds a Diploma in IT Management from IIE Rosebank College. So the code has both engineering practice and management context.';
-  if(/project|built|build|portfolio|app|which/.test(q))return 'There are '+PROJECTS.length+' projects here, including Penned (messaging and marketplace), Relay (mobile chat and payments), OrgChat API, Robot World, and data pipelines. Ask me about one by name and I’ll give you the details.';
+  if(/project|built|build|portfolio|app|which/.test(q))return 'There are '+PROJECTS.length+' projects here, including live websites for Aurea Studio, ARQ Arquitectura and Mashau Consulting, plus Penned, Relay, OrgChat API and data pipelines. Ask me about one by name and I’ll give you the details.';
   if(/who|name|about you|about talent/.test(q))return 'Talent Nduvheni is a South African software developer and IT technician who builds backend systems and web apps. Also the human this chatbot is shamelessly enthusiastic about.';
   return 'I know the portfolio facts: projects, tools, experience, education, and contact details. Try one of those topics — my crystal ball is still in the shop.';
 }
