@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: point Sitemap at the live URL when deployed
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
